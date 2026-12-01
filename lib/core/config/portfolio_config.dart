@@ -21,6 +21,8 @@ class ProfileConfig {
     required this.linkedInUrl,
     required this.githubUrl,
     required this.resumeUrl,
+    required this.resumeRelativePath,
+    required this.resumeFileName,
     required this.heroVideoAssetPath,
     required this.heroFallbackImageAssetPath,
     required this.profileImageAssetPath,
@@ -48,8 +50,14 @@ class ProfileConfig {
   /// Configurable GitHub URL. Leave empty to keep GitHub button hidden until set.
   final String githubUrl;
 
-  /// Configurable PDF Resume URL. Leave empty to display in-app editorial summary.
+  /// Hosted PDF Resume URL for mobile/external downloads.
   final String resumeUrl;
+
+  /// Relative web path served by Firebase Hosting and local web builds.
+  final String resumeRelativePath;
+
+  /// Suggested download filename for the resume PDF.
+  final String resumeFileName;
 
   final String heroVideoAssetPath;
   final String heroFallbackImageAssetPath;
@@ -172,7 +180,9 @@ abstract final class PortfolioConfig {
     phone: '+91 98430 92710',
     linkedInUrl: 'https://linkedin.com/in/ajith-ravi-ab72a5255',
     githubUrl: '',
-    resumeUrl: '',
+    resumeUrl: 'https://ajith-dev-portfolio.web.app/resume/Ajith_Kumar_R_Resume.pdf',
+    resumeRelativePath: 'resume/Ajith_Kumar_R_Resume.pdf',
+    resumeFileName: 'Ajith_Kumar_R_Resume.pdf',
     heroVideoAssetPath: 'assets/videos/hero_workspace.mp4',
     heroFallbackImageAssetPath: 'assets/images/hero_workspace.jpg',
     profileImageAssetPath: 'assets/images/profile_portrait.jpg',

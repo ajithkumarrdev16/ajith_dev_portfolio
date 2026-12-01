@@ -21,6 +21,7 @@ dependencies:
   http: ^1.2.2
   url_launcher: ^6.3.1
   video_player: ^2.9.5
+  web: ^1.1.1
 
   # Firebase integration (configured via `flutterfire configure`, no secrets in code)
   firebase_core: ^3.13.0
@@ -38,5 +39,6 @@ dev_dependencies:
 flutter:
   uses-material-design: true
   assets:
+    - assets/docs/
     - assets/images/
     - assets/videos/

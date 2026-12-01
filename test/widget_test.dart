@@ -1,4 +1,5 @@
 import 'package:ajith_dev_portfolio/app/app.dart';
+import 'package:ajith_dev_portfolio/core/config/portfolio_config.dart';
 import 'package:ajith_dev_portfolio/core/di/service_locator.dart';
 import 'package:ajith_dev_portfolio/core/services/firebase_service.dart';
 import 'package:ajith_dev_portfolio/core/theme/app_colors.dart';
@@ -122,13 +123,18 @@ void main() {
       );
       expect(find.text('3+'), findsOneWidget);
 
-      // Navigate to Contact & verify GitHub hidden + form validation
+      // Navigate to Contact & verify GitHub hidden + Download Resume + form validation
       await tester.tap(find.text('Contact').last);
       await tester.pump();
       await tester.pump(const Duration(milliseconds: 900));
       expect(
         find.text("Let's build something meaningful."),
         findsOneWidget,
+      );
+      expect(find.text('Download Resume'), findsOneWidget);
+      expect(
+        PortfolioConfig.profile.resumeUrl,
+        'https://ajith-dev-portfolio.web.app/resume/Ajith_Kumar_R_Resume.pdf',
       );
       expect(find.text('GitHub'), findsNothing);
 

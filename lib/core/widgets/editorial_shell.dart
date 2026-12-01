@@ -485,8 +485,8 @@ class _EditorialDrawer extends StatelessWidget {
                     Navigator.of(context).pop();
                     PortfolioActions.openOrPreviewResume(context);
                   },
-                  icon: const Icon(Icons.description_outlined, size: 18),
-                  label: const Text('Resume Snapshot'),
+                  icon: const Icon(Icons.download_outlined, size: 18),
+                  label: const Text('Download Resume'),
                 ),
               ),
             ],

@@ -8,6 +8,7 @@ import '../../../../core/constants/app_radius.dart';
 import '../../../../core/constants/app_spacing.dart';
 import '../../../../core/extensions/context_extensions.dart';
 import '../../../../core/typography/app_typography.dart';
+import '../../../../core/utils/portfolio_actions.dart';
 import '../../../../core/utils/responsive.dart';
 import '../../../../core/widgets/editorial_buttons.dart';
 import '../../../../core/widgets/editorial_divider.dart';
@@ -241,6 +242,12 @@ class AboutScreen extends StatelessWidget {
                   EditorialSecondaryButton(
                     label: 'Education',
                     onPressed: () => context.go('/education'),
+                  ),
+                  EditorialSecondaryButton(
+                    label: 'Download Resume',
+                    icon: Icons.download_outlined,
+                    onPressed: () =>
+                        PortfolioActions.openOrPreviewResume(context),
                   ),
                 ],
               ),

@@ -335,6 +335,11 @@ class _ProfileNarrativeColumn extends StatelessWidget {
               icon: Icons.arrow_forward_rounded,
               onPressed: () => context.go('/about'),
             ),
+            EditorialSecondaryButton(
+              label: 'Download Resume',
+              icon: Icons.download_outlined,
+              onPressed: () => PortfolioActions.openOrPreviewResume(context),
+            ),
             IconButton(
               tooltip: 'LinkedIn',
               onPressed: () => PortfolioActions.openLinkedIn(context),
